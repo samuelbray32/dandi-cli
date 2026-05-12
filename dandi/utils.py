@@ -620,7 +620,8 @@ def _get_instance(
             f" please contact that server's administrators: {e}"
         )
     # our_version = Version(__version__)
-    our_version = Version("0.67.2")
+    # our_version = Version("0.67.2")
+    our_version = minversion
     if our_version < minversion:
         raise CliVersionTooOldError(our_version, minversion, bad_versions)
     if our_version in bad_versions:
